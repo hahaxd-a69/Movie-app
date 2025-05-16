@@ -9,7 +9,12 @@ function Favorites() {
   }, []);
   return (
     <div className="favorites">
-      <h2>Your Favorite Movies</h2>
+      <h2>
+        {favorites.length === 0 && ""}
+        {favorites.length === 1 && "Your favorite Movie"}
+        {favorites.length > 1 && "Your favorite Movies"}
+      </h2>
+
       {favorites.length === 0 ? (
         <p>No favorite movies yet.</p>
       ) : (
